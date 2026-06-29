@@ -1,0 +1,324 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#eef2ff,#dbeafe);
+    color:#333;
+}
+
+.main-container{
+    width:100%;
+}
+
+/* Navbar */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#1e3a8a;
+    color:white;
+    padding:18px 60px;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.navbar ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.navbar li{
+    cursor:pointer;
+    transition:.3s;
+}
+
+.navbar li:hover{
+    color:#facc15;
+}
+
+/* Hero */
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+    background:linear-gradient(135deg,#2563eb,#4f46e5);
+    color:white;
+}
+
+.hero h3{
+    letter-spacing:4px;
+    margin-bottom:10px;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    width:70%;
+    margin:auto;
+    line-height:30px;
+    font-size:18px;
+}
+
+/* Cards */
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin:40px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:260px;
+    padding:30px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h2{
+    color:#2563eb;
+    font-size:40px;
+}
+
+.card p{
+    margin-top:10px;
+}
+
+/* Form */
+
+.form-section{
+    width:90%;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.form-section h2{
+    margin-bottom:20px;
+    text-align:center;
+}
+
+.form-section input{
+    width:100%;
+    padding:14px;
+    margin-bottom:15px;
+    border:2px solid #ddd;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.form-section input:focus{
+    border-color:#2563eb;
+    outline:none;
+}
+
+.add-btn{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:8px;
+    background:#2563eb;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.add-btn:hover{
+    background:#1d4ed8;
+}
+
+/* Search */
+
+.search-box{
+    width:90%;
+    margin:30px auto;
+}
+
+.search-box input{
+    width:100%;
+    padding:15px;
+    border-radius:8px;
+    border:2px solid #ccc;
+}
+
+/* Table */
+
+.table-section{
+    width:90%;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.table-section h2{
+    margin-bottom:20px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th{
+    background:#2563eb;
+    color:white;
+    padding:15px;
+}
+
+table td{
+    padding:14px;
+    text-align:center;
+    border-bottom:1px solid #ddd;
+}
+
+table tr:nth-child(even){
+    background:#f5f5f5;
+}
+
+table tr:hover{
+    background:#eef4ff;
+}
+
+.pass{
+    color:green;
+    font-weight:bold;
+}
+
+.fail{
+    color:red;
+    font-weight:bold;
+}
+
+.delete-btn{
+    background:red;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.delete-btn:hover{
+    background:darkred;
+}
+
+.no-data{
+    text-align:center;
+    padding:30px;
+    color:#666;
+}
+
+/* Info Section */
+
+.info-section{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    margin:50px;
+    flex-wrap:wrap;
+}
+
+.info-card{
+    width:300px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.info-card:hover{
+    transform:scale(1.05);
+}
+
+.info-card h3{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+/* Footer */
+
+.footer{
+    background:#1e3a8a;
+    color:white;
+    text-align:center;
+    padding:40px;
+    margin-top:50px;
+}
+
+.footer h2{
+    margin-bottom:10px;
+}
+
+.footer p{
+    margin:8px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.navbar{
+flex-direction:column;
+gap:20px;
+padding:20px;
+}
+
+.navbar ul{
+flex-direction:column;
+text-align:center;
+}
+
+.hero h1{
+font-size:32px;
+}
+
+.hero p{
+width:95%;
+}
+
+.cards,
+.info-section{
+flex-direction:column;
+align-items:center;
+}
+
+.card,
+.info-card{
+width:90%;
+}
+
+table{
+font-size:13px;
+}
+
+}
